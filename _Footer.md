@@ -1,0 +1,2 @@
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />여기에 작성된 게시물들은 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>를 준수합니다.  
+따라서 있는 그대로 출처를 표시하여 상업적 또는 비상업적 용도로 자유로이 공유할 수 있습니다.
